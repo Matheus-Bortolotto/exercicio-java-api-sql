@@ -13,7 +13,7 @@ public class ConnectionFactory {
     // Se usar SID, use em vez disso:
     // private static final String URL  = "jdbc:oracle:thin:@oracle.fiap.com.br:1521:orcl";
 
-    private static final String USER = "RM555189";       // ex.: RM123456
+    private static final String USER = "RM555189";       // ex.: RM1234564
     private static final String PASS = "040506";    // ex.: 040506
     // ===============================================
 
